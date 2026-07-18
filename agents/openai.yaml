@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Design Handoff Fidelity"
+  short_description: "Require assets, tokens, static mocks, and screenshot QA for pixel-faithful UI handoff."
+  default_prompt: "Apply the UI design handoff fidelity workflow: freeze the visual source, require assets and tokens, build static first, and verify with screenshot QA before integrating real data."

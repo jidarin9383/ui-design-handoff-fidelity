@@ -1,5 +1,7 @@
 # UI Design Handoff Fidelity
 
+[中文说明](README.zh-CN.md)
+
 A Codex skill for turning visual references into implementation-ready UI handoffs. It prevents a screenshot from being mistaken for a complete design deliverable.
 
 The workflow requires a frozen visual source, independent assets, documented design tokens, a static fidelity mock, and screenshot QA before real-data integration or refactoring.
